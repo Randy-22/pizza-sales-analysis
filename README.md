@@ -148,7 +148,7 @@ pizza_sales.csv
 
 ## Data Source
 
-Pizza sales dataset — _\<add source e.g. Kaggle link, course name, or "provided dataset"\>_
+Pizza sales dataset — Kaggle dataset [https://www.kaggle.com/datasets/nextmillionaire/pizza-sales-dataset?resource=download]
 
 **Date range:** 2015 (full calendar year)
 **Records:** ~48,620 order lines across ~21,350 distinct orders
